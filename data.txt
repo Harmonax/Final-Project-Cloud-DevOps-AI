@@ -1,0 +1,1 @@
+Halo dunia! Ini adalah contoh file teks untuk menghitung jumlah kata dengan Python.
