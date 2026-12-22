@@ -15,4 +15,3 @@ if __name__ == "__main__":
 
     if jumlah >= 0:
         print(f"Jumlah kata dalam '{file_target}': {jumlah}")
-        
